@@ -1,0 +1,2 @@
+- **Reference / Inspiration ⬇️**
+  - [Inspiration code and technique](https://codepen.io/GreenSock/pen/gOvvJee)
